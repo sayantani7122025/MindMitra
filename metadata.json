@@ -1,0 +1,6 @@
+{
+  "name": "MindMitra",
+  "description": "A Generative AI-powered mental wellness companion for students preparing for high-stakes Indian competitive exams (NEET, JEE, CUET, CAT, GATE, UPSC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
